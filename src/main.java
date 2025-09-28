@@ -5,9 +5,11 @@ public static void main(String[] args) {
 
     int m =2;
 
-    String strs = "a";
+    String strs = "A man, a plan, a canal: Panama";
 
 
+    boolean result = ValidPalindrome.isPalindrome(strs);
 
-    LengthLastWord.lengthOfLastWord(strs);
+    System.out.println(result);
+
 }
